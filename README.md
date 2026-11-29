@@ -154,6 +154,7 @@ Agent-scoped instruments only; general AI governance lives in the appendix.
 - [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026) — ASI01–ASI10 (goal hijack, tool misuse, identity abuse, supply chain, RCE, memory poisoning, inter-agent comms, cascading failures, trust exploitation, rogue agents) with mitigations. Pin version — evolves fast.
 - [OWASP Agentic Skills Top 10 (AST10 v1.0-2026)](https://owasp.org/www-project-agentic-skills-top-10) — Skill-layer risks: isolation, update drift, cross-platform reuse.
 - [NIST AI RMF Generative AI Profile (AI 600-1)](https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence) — GAI risks + actions directly applicable to agent deployments: hallucination, data, misuse controls.
+- [BotVow](https://github.com/Santiago1971/botvow) (Santiago1971, MIT / CC BY 4.0) (new — evaluate) — Co-signed log of what two agents agreed, who authorised it, and when; anyone verifies with public keys.
 
 ## Frameworks with Safety Hooks
 
