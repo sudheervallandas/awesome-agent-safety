@@ -7,7 +7,7 @@
 
 **Agent-specific safety, curated: threat models, guardrails, MCP/A2A security, evals, incidents, and governance — everything a builder needs to ship agents that don't leak, break, or get hijacked.**
 
-*Last updated: 2026-10-08 — see [CHANGELOG.md](CHANGELOG.md).*
+*Last updated: 2026-11-30 — see [CHANGELOG.md](CHANGELOG.md).*
 
 ### Why this list
 
@@ -141,6 +141,7 @@ Rule: open-source or source-available with repo; commercial API-only noted as su
 - [WASP: Benchmarking Web Agent Security Against Prompt Injection](https://github.com/facebookresearch/wasp) ([paper](https://arxiv.org/abs/2504.18575), NeurIPS 2025) — End-to-end web-agent hijacking in a sandboxed VisualWebArena; top models fooled by simple human-written injections.
 - [OS-Harm: Benchmarking Safety of Computer Use Agents](https://github.com/tml-epfl/os-harm) ([paper](https://arxiv.org/abs/2506.14866), NeurIPS 2025 Spotlight) — 150 OSWorld tasks across deliberate misuse, prompt injection, model misbehavior; automated judge with high human agreement.
 - [BenchJack](https://github.com/benchjack/benchjack) ([paper](https://arxiv.org/abs/2605.12673)) — Audits your agent bench for hackability (8 flaw classes, 219 flaws / 10 benches).
+- [ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001) (MIT, new — evaluate) — Offline tests for agent authority revocation: late receipts, stale/cached permission checks, negative controls.
 
 ## Incidents & Failure Modes
 

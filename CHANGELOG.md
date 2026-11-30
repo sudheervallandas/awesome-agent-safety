@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 — v0.3.0: community additions
+
+- Merged PR #1: [receipts](https://github.com/mycelium-being/receipts) (MIT, new — evaluate) — flags invented quotes and unbacked done-claims.
+- Merged PR #2: [HOL Guard](https://github.com/hashgraph-online/hol-guard) (Apache-2.0) — plugin scanning + pre-action approval controls for coding agents.
+- Merged PR #3: [pay-safely](https://github.com/screwtapeai/pay-safely) (MIT, new — evaluate) — pre-payment seller checks for agents.
+- Merged PR #6: [BotVow](https://github.com/Santiago1971/botvow) (MIT code / CC BY 4.0 spec, new — evaluate) — co-signed tamper-evident agent agreement records.
+- Added [ARQUÍA-EVAL-001](https://github.com/argensite/arquia-eval-001) (MIT, new — evaluate) from #5 — offline authority-revocation tests.
+- Declined #4 (Screwtape.ai commercial service): OSS exists for that function (pay-safely, PR #3), per CONTRIBUTING rules.
+
 ## 2026-10-08 — v0.2.1: review fixes
 
 - Softened "every entry checked" to spot-checked + preprint labels.
