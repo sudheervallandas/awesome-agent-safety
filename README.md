@@ -124,6 +124,7 @@ Rule: open-source or source-available with repo; commercial API-only noted as su
 - [mcp-shield](https://github.com/thuggeelya/mcp-shield) (Apache-2.0, new) — Bandit-for-MCP scanner (0–100 score) + deny/allow proxy + SARIF.
 - [Cordum](https://github.com/cordum-io/cordum) (BUSL-1.1, source-available, NOT OSI open-source) — Control plane: policy kernel + human approvals + MCP gateway + audit.
 - [receipts](https://github.com/mycelium-being/receipts) (MIT, new) — Stdlib-only skill: flags quotes absent from a source corpus and refuses done-claims that name no existing file, commit or URL.
+- [pay-safely](https://github.com/screwtapeai/pay-safely) (Screwtape.ai, MIT, new — evaluate) — Check that a seller is safe to pay before your AI agent pays.
 - Lakera Guard — commercial API only (no OSS guard repo); demo client at [lakeraai/guard-demo-client](https://github.com/lakeraai/guard-demo-client). Listed for completeness; prefer OSS above for self-hosting.
 
 ## Evals, Benchmarks & Red-Teaming
